@@ -1,0 +1,23 @@
+project:
+  type: website
+  output-dir: docs
+  render:
+    - "*.qmd"
+
+website:
+  title: "Raphaël Piters"
+  navbar:
+    left:
+      - href: index.qmd
+        text: About
+      - research.qmd
+      - projects.qmd
+      - teaching.qmd
+      - blog.qmd
+      - cv.qmd
+
+format:
+  html:
+    theme: litera
+    css: styles.css
+    toc: false
